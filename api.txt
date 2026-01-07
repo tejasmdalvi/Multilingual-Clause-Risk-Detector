@@ -1,0 +1,15 @@
+        api_key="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"   # replace with your key
+
+
+camerapro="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"
+
+
+tejasdalvi.sa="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"
+
+
+OPENROUTER_KEYS = [
+   """   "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",  # your key
+  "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",  # teammate 1
+    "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",  # teammate 2
+    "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",  # teammate 3 """
+]
